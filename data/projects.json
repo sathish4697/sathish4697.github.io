@@ -1,0 +1,244 @@
+{
+  "projects": [
+    {
+      "name": "arrwaterfall",
+      "category": "SaaS finance analytics",
+      "description": "A SaaS ARR bridge for finance and analytics teams that separates renewals, churn, expansion and FX. A DuckDB SQL pipeline feeds validated Power BI reporting.",
+      "highlights": [
+        "Every customer-month closes to the cent: opening + movements + FX = closing exactly.",
+        "A grace window (default 60 days) separates a late renewal from churn plus a returning customer; sensitivity runs at 0, 30, 60 and 90 days.",
+        "Models about 900 customers on annual and multi-year contracts."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "SQL",
+        "Power BI",
+        "TMDL",
+        "Mermaid"
+      ],
+      "links": {
+        "source": "https://github.com/sathish4697/arrwaterfall"
+      },
+      "image": "assets/images/projects/arrwaterfall.svg",
+      "hero": {
+        "src": "assets/images/projects/arrwaterfall-hero.jpg",
+        "alt": "arrwaterfall — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "funnelshift",
+      "category": "Product analytics",
+      "description": "A DuckDB SQL toolkit that computes validated event funnels and explains conversion changes by splitting them into mix and rate effects. Funnels are declared in YAML and checked before any SQL is rendered.",
+      "highlights": [
+        "The mix and rate effects add up to the observed change exactly, with no residual.",
+        "Step-matching SQL is tested against a brute-force oracle over every ordered subsequence of a user's events.",
+        "Synthetic data covers 60,000 signups over 20 weeks and 361,574 events."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "SQL",
+        "Jinja2",
+        "YAML",
+        "Pydantic",
+        "Parquet"
+      ],
+      "links": {
+        "source": "https://github.com/sathish4697/funnelshift"
+      },
+      "image": "assets/images/projects/funnelshift.svg",
+      "hero": {
+        "src": "assets/images/projects/funnelshift-hero.jpg",
+        "alt": "funnelshift — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "fvastairstep",
+      "category": "Demand planning analytics",
+      "description": "A Python tool that measures forecast value added at each step of a weekly S&OP cycle, from naive baseline to locked consensus. Forecast versions are kept in a DuckDB store, and results are exported as CSV extracts for a Tableau workbook.",
+      "highlights": [
+        "Each step is scored at the frozen-horizon lag (lag 2) as a paired difference with a moving-block bootstrap interval (2,000 resamples, blocks of 4).",
+        "Classifies sales overrides by direction and size and flags which moved the forecast toward or away from the actual.",
+        "Synthetic data covers 40 SKUs in 4 families and 3 customers: 120 series with 104 weeks of actuals."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "Tableau",
+        "SQL",
+        "Bootstrap Statistics",
+        "CSV"
+      ],
+      "links": {
+        "source": "https://github.com/sathish4697/fvastairstep"
+      },
+      "image": "assets/images/projects/fvastairstep.svg",
+      "hero": {
+        "src": "assets/images/projects/fvastairstep-hero.jpg",
+        "alt": "fvastairstep — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "likeforlike",
+      "category": "Retail BI",
+      "description": "Calculates like-for-like (comparable-store) sales for a homeware chain on a 4-5-4 fiscal calendar. A DuckDB mart drives a Power BI report that a static validator checks.",
+      "highlights": [
+        "Every store-week is classified as comp or given exactly one non-comp reason.",
+        "Total growth splits into five buckets that add up with no residual.",
+        "The prior-year comparison is restated after a 53-week year; the data covers 60 stores at the start and 70 store ids."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "SQL",
+        "Power BI",
+        "DAX",
+        "TMDL",
+        "YAML"
+      ],
+      "links": {
+        "source": "https://github.com/sathish4697/likeforlike"
+      },
+      "image": "assets/images/projects/likeforlike.svg",
+      "hero": {
+        "src": "assets/images/projects/likeforlike-hero.jpg",
+        "alt": "likeforlike — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "promisedrift",
+      "category": "Supplier performance analytics",
+      "description": "Scores supplier on-time-in-full (OTIF) four ways from the same PO lines and shows how much of the gap between the ERP scorecard and the first-confirmed-date number comes from early arrivals, moved promise dates and partial shipments. Results are delivered in a Power BI report.",
+      "highlights": [
+        "Compares four explicit OTIF definitions (D1 to D4).",
+        "The bridge components sum exactly to D3 minus D1, overall and per supplier.",
+        "Models about 35 tier-2 suppliers feeding an automotive interior-systems manufacturer."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "SQL",
+        "Power BI",
+        "DAX",
+        "TMDL"
+      ],
+      "links": {
+        "source": "https://github.com/sathish4697/promisedrift"
+      },
+      "image": "assets/images/projects/promisedrift.svg",
+      "hero": {
+        "src": "assets/images/projects/promisedrift-hero.jpg",
+        "alt": "promisedrift — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "flexbudget",
+      "category": "Healthcare finance analytics",
+      "description": "Splits the budget variance of an outpatient clinic network into volume, mix, spending, wage-rate and efficiency effects. A DuckDB SQL engine is the tested reference, and a Power BI project reads the exported star schema.",
+      "highlights": [
+        "Variance components add up to the cent, so a clinic with 25% more patients is not reported as wasteful.",
+        "A calibrate command re-estimates cost per visit from the prior year and flags standards more than 10% off.",
+        "Covers 18 clinics, 24 months, 4 visit types and 7 cost lines."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "SQL",
+        "Power BI",
+        "DAX",
+        "TMDL"
+      ],
+      "links": {
+        "source": "https://github.com/sathish4697/flexbudget"
+      },
+      "image": "assets/images/projects/flexbudget.svg",
+      "hero": {
+        "src": "assets/images/projects/flexbudget-hero.jpg",
+        "alt": "flexbudget — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "backdated",
+      "category": "Analytics engineering",
+      "description": "A dbt and DuckDB project that builds a Type 2 account dimension from effective-dated change events. It restates revenue when territory changes are entered late and ties as-was and as-is revenue out with dbt tests.",
+      "highlights": [
+        "After every batch the incremental build must equal a full refresh and a brute-force day-by-day as-of oracle.",
+        "A restatement bridge explains each territory's as-was versus as-is difference by the accounts that moved.",
+        "Seeded scenario: 40 accounts move from T-07 to T-26, recorded 30 days late."
+      ],
+      "technologies": [
+        "dbt",
+        "DuckDB",
+        "SQL",
+        "Python",
+        "Parquet"
+      ],
+      "image": "assets/images/projects/backdated.svg",
+      "hero": {
+        "src": "assets/images/projects/backdated-hero.jpg",
+        "alt": "backdated — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "hashbisect",
+      "category": "Data reconciliation",
+      "description": "Reconciles one table between an operational database and a warehouse without pulling it across. It compares count and hash sums over key ranges and splits only the ranges that differ, down to a few dozen rows that are diffed exactly.",
+      "highlights": [
+        "Names every missing, extra and changed row, and the columns that changed.",
+        "Segments split into 8 sub-segments until at most 64 rows remain, then are diffed exactly.",
+        "Synthetic test set of 120,000 postings across SQLite and DuckDB."
+      ],
+      "technologies": [
+        "Python",
+        "SQLite",
+        "DuckDB",
+        "sqlglot",
+        "SQL",
+        "TOML"
+      ],
+      "links": {
+        "source": "https://github.com/sathish4697/hashbisect"
+      },
+      "image": "assets/images/projects/hashbisect.svg",
+      "hero": {
+        "src": "assets/images/projects/hashbisect-hero.jpg",
+        "alt": "hashbisect — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "groupclose",
+      "category": "Finance consolidation",
+      "description": "Consolidates a five-entity, multi-currency group in layered DuckDB SQL. It translates local trial balances to USD, reconciles intercompany activity and produces consolidated statements checked by assertion queries.",
+      "highlights": [
+        "The cumulative translation adjustment is computed twice, as a balancing figure and analytically, and the two must agree to the cent for every entity and month.",
+        "Intercompany differences are classified as FX, timing or amount, so only real booking mistakes surface.",
+        "Covers a US parent with UK, German, Indian and Canadian subsidiaries."
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "SQL",
+        "DECIMAL Arithmetic",
+        "CSV Reporting"
+      ],
+      "links": {
+        "source": "https://github.com/sathish4697/groupclose"
+      },
+      "image": "assets/images/projects/groupclose.svg",
+      "hero": {
+        "src": "assets/images/projects/groupclose-hero.jpg",
+        "alt": "groupclose — Concept render",
+        "caption": "Concept render"
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "roles": [
+    {
+      "company": "PepsiCo",
+      "logo": "assets/images/logos/pepsico.svg",
+      "title": "Data Analyst",
+      "start": "Jan 2025",
+      "end": "Present",
+      "description": "Analyses customer engagement, retention and product performance, and delivers dashboards, pipelines and churn models for business reporting.",
+      "highlights": [
+        "Wrote MySQL queries with CTEs, correlated subqueries and window functions to analyse customer engagement, daily active users, retention patterns and product performance.",
+        "Built interactive Tableau dashboards over Excel, AWS S3, RDS and Redshift, JSON and XML data to monitor KPIs, customer activity and product performance.",
+        "Evaluated product changes with A/B testing, hypothesis testing, Bayesian analysis and causal inference, and gave data-backed recommendations to business stakeholders.",
+        "Automated data cleaning, validation and deduplication with Python, Pandas and Apache Airflow, improving data consistency for business reporting.",
+        "Engineered ETL pipelines that extract NoSQL data and process large datasets with Hadoop, HDFS, Hive and Apache Spark for downstream reporting.",
+        "Built churn and customer-segmentation models on large-scale user activity logs with SparkSQL, SparkML, Scikit-learn, Random Forest, XGBoost, SVM and neural networks."
+      ],
+      "technologies": [
+        "MySQL",
+        "Tableau",
+        "Python",
+        "Pandas",
+        "Apache Airflow",
+        "Apache Spark",
+        "Hadoop",
+        "Hive",
+        "AWS Redshift",
+        "Scikit-learn",
+        "XGBoost",
+        "A/B Testing"
+      ]
+    },
+    {
+      "company": "Hexaware Technologies",
+      "logo": "assets/images/logos/hexaware-technologies.png",
+      "title": "Data Analyst",
+      "start": "Jan 2021",
+      "end": "Apr 2023",
+      "description": "Supported enterprise data warehouse development with ETL, data profiling, PL/SQL and data modeling.",
+      "highlights": [
+        "Translated business objectives into data requirements and functional specifications through requirements-gathering meetings and JAD sessions with business analysts and subject matter experts.",
+        "Ran Informatica PowerCenter ETL processes to extract, transform, cleanse and consolidate data for enterprise data warehouse loading.",
+        "Developed PL/SQL procedures, functions, views, triggers and packages to support database operations and business rules.",
+        "Performed data profiling and quality checks to find inconsistencies and validate source records, improving accuracy before loading to target warehouses.",
+        "Maintained Source-to-Target Mapping documents covering source attributes, transformation rules and target structures.",
+        "Designed logical and physical data models in Oracle with ERwin, including fact and dimension tables and forward and reverse engineering."
+      ],
+      "technologies": [
+        "Informatica PowerCenter",
+        "ETL",
+        "PL/SQL",
+        "Oracle",
+        "ERwin",
+        "Data Profiling",
+        "Source-to-Target Mapping",
+        "Data Warehousing"
+      ]
+    }
+  ]
+}

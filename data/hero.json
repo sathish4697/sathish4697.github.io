@@ -1,0 +1,35 @@
+{
+  "name": "Venkata Sathish Gorijala",
+  "title": "Data Analyst | SQL, Python, Tableau & ETL",
+  "summary": "Data Analyst with 4+ years of experience in data analytics, business intelligence and data warehousing. I build KPI dashboards, ETL pipelines, A/B tests and churn prediction models, and turn complex datasets into clear recommendations for business stakeholders, product managers and engineering teams.",
+  "location": "Houston, TX",
+  "readouts": [
+    {
+      "value": "4+ yrs",
+      "label": "in analytics, BI and data warehousing"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "View projects",
+      "href": "#projects",
+      "kind": "primary"
+    },
+    {
+      "label": "Resume",
+      "href": "assets/files/venkata-gorijala-resume.pdf",
+      "kind": "resume"
+    },
+    {
+      "label": "Get in touch",
+      "href": "#contact",
+      "kind": "secondary"
+    }
+  ],
+  "social": {
+    "github": "https://github.com/sathish4697",
+    "linkedin": "https://www.linkedin.com/in/venkata-sathish-gorijala-9012a5209/",
+    "email": "gorijala.venkata@gmail.com",
+    "phone": "469-783-4967"
+  }
+}

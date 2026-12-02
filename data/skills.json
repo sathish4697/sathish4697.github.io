@@ -1,0 +1,112 @@
+{
+  "groups": [
+    {
+      "name": "Databases & SQL",
+      "items": [
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+        "SQL Server",
+        "Oracle",
+        "PL/SQL",
+        "CTEs",
+        "Window Functions",
+        "Stored Procedures",
+        "Query Optimization",
+        "NoSQL"
+      ]
+    },
+    {
+      "name": "Programming",
+      "items": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "Jupyter Notebook"
+      ]
+    },
+    {
+      "name": "Visualization & BI",
+      "items": [
+        "Tableau",
+        "Power BI",
+        "DAX",
+        "Power Query",
+        "Microsoft Excel",
+        "Google Sheets",
+        "Dashboard Development",
+        "Reporting Automation"
+      ]
+    },
+    {
+      "name": "Analytics & Statistics",
+      "items": [
+        "Exploratory Data Analysis",
+        "KPI Reporting",
+        "Ad Hoc Analysis",
+        "Trend Analysis",
+        "Variance Analysis",
+        "Root Cause Analysis",
+        "Customer Segmentation",
+        "A/B Testing",
+        "Hypothesis Testing",
+        "Bayesian Analysis",
+        "Causal Inference"
+      ]
+    },
+    {
+      "name": "ETL & Data Management",
+      "items": [
+        "ETL Pipelines",
+        "Apache Airflow",
+        "Informatica PowerCenter",
+        "Data Warehousing",
+        "Source-to-Target Mapping",
+        "Data Cleaning",
+        "Data Profiling",
+        "Data Validation",
+        "Data Reconciliation",
+        "Data Quality"
+      ]
+    },
+    {
+      "name": "Cloud & Big Data",
+      "items": [
+        "AWS S3",
+        "AWS RDS",
+        "AWS Redshift",
+        "Apache Spark",
+        "SparkSQL",
+        "SparkML",
+        "Hadoop",
+        "HDFS",
+        "Hive"
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "items": [
+        "Predictive Analytics",
+        "Classification Models",
+        "Feature Engineering",
+        "Churn Prediction",
+        "Random Forest",
+        "XGBoost",
+        "SVM",
+        "Neural Networks"
+      ]
+    },
+    {
+      "name": "Data Modeling & Tools",
+      "items": [
+        "ERwin",
+        "Logical and Physical Data Modeling",
+        "Fact and Dimension Tables",
+        "Jira",
+        "Git",
+        "Microsoft PowerPoint"
+      ]
+    }
+  ]
+}

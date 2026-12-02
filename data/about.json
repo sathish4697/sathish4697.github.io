@@ -1,0 +1,34 @@
+{
+  "paragraphs": [
+    "I am a Data Analyst with expertise in SQL, Python, Tableau and ETL development. I work across analytics, business intelligence and data warehousing.",
+    "At PepsiCo I analyse customer engagement, retention and product performance. I build Tableau dashboards on AWS data and evaluate product changes with A/B testing, Bayesian analysis and causal inference.",
+    "I also build ETL pipelines and churn models. The pipelines use Apache Spark, Hadoop, Hive and Airflow, and the models use Random Forest, XGBoost, SVM and neural networks.",
+    "Earlier, at Hexaware Technologies, I ran Informatica PowerCenter ETL, wrote PL/SQL, profiled data and designed ERwin data models for an enterprise data warehouse."
+  ],
+  "highlights": [
+    {
+      "label": "Focus",
+      "value": "Data analytics & business intelligence"
+    },
+    {
+      "label": "Current role",
+      "value": "Data Analyst, PepsiCo"
+    },
+    {
+      "label": "Experience",
+      "value": "4+ years"
+    },
+    {
+      "label": "Base",
+      "value": "Houston, TX"
+    },
+    {
+      "label": "Degree",
+      "value": "Master's, Management Information Systems"
+    },
+    {
+      "label": "Core tools",
+      "value": "SQL, Python, Tableau, Spark, Airflow"
+    }
+  ]
+}
